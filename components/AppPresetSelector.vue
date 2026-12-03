@@ -7,7 +7,7 @@ const props = defineProps<{
   modelValue: Preset
 }>()
 
-const emit = defineEmits<{(e: 'update:modelValue', value: Preset): void}>()
+const emit = defineEmits<{ (e: 'update:modelValue', value: Preset): void }>()
 
 const value = computed({
   get () {
