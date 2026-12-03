@@ -77,7 +77,7 @@ export default defineNuxtConfig({
     'vuetify/lib/styles/main.sass'
   ],
   modules: [
-    '@nuxtjs/eslint-module',
+    '@nuxt/eslint',
     '@vite-pwa/nuxt'
   ],
   typescript: {
