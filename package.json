@@ -20,14 +20,15 @@
     "@munierujp/eslint-config": "33.0.0",
     "@nuxt/eslint": "1.17.0",
     "@tsconfig/bases": "1.0.30",
-    "@vite-pwa/nuxt": "0.7.0",
+    "@vite-pwa/nuxt": "2.0.4",
     "eslint": "10.16.0",
     "jiti": "2.7.0",
     "markuplint": "4.11.8",
     "npm-run-all2": "7.0.2",
-    "nuxt": "3.11.2",
+    "nuxt": "4.7.0",
     "sass": "1.86.0",
     "typescript": "5.4.5",
-    "vuetify": "3.5.18"
+    "vue": "3.5.46",
+    "vuetify": "3.13.8"
   }
 }

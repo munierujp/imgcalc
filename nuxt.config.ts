@@ -3,6 +3,7 @@ const APP_DESCRIPTION = 'Web app for calculating image size from aspect ratio'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
+  compatibilityDate: '2024-04-03',
   app: {
     head: {
       title: APP_NAME,
@@ -74,7 +75,7 @@ export default defineNuxtConfig({
     ]
   },
   css: [
-    'vuetify/lib/styles/main.sass'
+    'vuetify/styles'
   ],
   modules: [
     '@nuxt/eslint',
