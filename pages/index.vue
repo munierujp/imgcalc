@@ -3,7 +3,11 @@ import type { Preset } from '../types/Preset'
 
 const config = useAppConfig()
 const presets = ref(config.presets)
-const preset = ref(presets.value[0])
+const [initialPreset] = presets.value
+if (!initialPreset) {
+  throw new Error('At least one image preset is required')
+}
+const preset = ref(initialPreset)
 const width = ref(preset.value.width)
 const widthRatio = ref(preset.value.widthRatio)
 const height = ref(preset.value.height)
