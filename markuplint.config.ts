@@ -12,6 +12,8 @@ const config: Config = {
     '\\.vue$': '@markuplint/vue-spec'
   },
   excludeFiles: [
+    './.nuxt/**/*',
+    './.output/**/*',
     './node_modules/**/*'
   ]
 }
