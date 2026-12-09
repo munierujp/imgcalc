@@ -4,6 +4,7 @@
   "description": "Web app for calculating image size from aspect ratio",
   "private": true,
   "scripts": {
+    "lint:lockfile": "lockfile-lint",
     "lint:secrets": "secretlint \"**/*\"",
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -26,6 +27,7 @@
     "@vite-pwa/nuxt": "2.0.4",
     "eslint": "10.16.0",
     "jiti": "2.7.0",
+    "lockfile-lint": "5.1.1",
     "markuplint": "4.11.8",
     "npm-run-all2": "7.0.2",
     "nuxt": "4.7.0",
