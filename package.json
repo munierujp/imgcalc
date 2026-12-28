@@ -16,6 +16,25 @@
     "preview": "nuxt preview",
     "typecheck": "tsc -p tsconfig.tools.json"
   },
+  "packageManager": "npm@12.2.3",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=26.15.1 <27",
+      "onFail": "error"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=12.2.3 <13",
+      "onFail": "error"
+    }
+  },
+  "allowScripts": {
+    "@parcel/watcher": false,
+    "es5-ext": false,
+    "esbuild": false,
+    "fsevents": false
+  },
   "devDependencies": {
     "@markuplint/vue-parser": "4.6.18",
     "@markuplint/vue-spec": "4.5.18",
