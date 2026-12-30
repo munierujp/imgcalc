@@ -1,0 +1,9 @@
+# Keep PR previews buildable until the Netlify integration is disconnected.
+[context.deploy-preview]
+  command = "corepack npm ci && corepack npm run generate"
+  publish = ".output/public"
+
+[context.deploy-preview.environment]
+  # Skip the bundled npm install. Corepack selects the pinned npm for npm ci.
+  NPM_FLAGS = "--version"
+  NITRO_PRESET = "static"
